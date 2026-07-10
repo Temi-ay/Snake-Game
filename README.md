@@ -58,3 +58,10 @@ The game ends when the snake:
 - Collides with its own body
 
 Press **Reset** to start a new game at the currently selected difficulty.
+
+## 📸 Screenshot
+ ![Snake Game Screenshot]()
+
+## 👤 Author
+-[Grace](https://github.com/Temi-ay)
+
