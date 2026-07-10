@@ -60,7 +60,7 @@ The game ends when the snake:
 Press **Reset** to start a new game at the currently selected difficulty.
 
 ## 📸 Screenshot
- ![Snake Game Screenshot]()
+ ![Snake Game Screenshot](Screenshot_10-7-2026_44339_127.0.0.1.jpeg)
 
 ## 👤 Author
 -[Grace](https://github.com/Temi-ay)
