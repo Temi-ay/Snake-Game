@@ -19,7 +19,7 @@
 }
 #scoreText{
     font-family: "Permanent Marker", cursive;
-    font-size: 100px
+    font-size: 100px;
 }
 #resetBtn{
     font-family: "Permanent Marker", cursive;
@@ -30,33 +30,24 @@
     border-radius: 15px;
     cursor: pointer;
 }
+
 @media (max-width: 600px) {
     #gameContainer {
         padding: 20px 16px 24px;
         border-radius: 14px;
         width: 92vw;
     }
- 
-    #gameTitle {
-        font-size: 18px;
-        letter-spacing: 3px;
-        margin-bottom: 16px;
-    }
- 
     #difficultySelector {
         gap: 8px;
         margin-bottom: 14px;
     }
- 
     .diffBtn {
         font-size: 9px;
         padding: 8px 10px;
     }
- 
     #scoreText {
         font-size: 48px;
     }
- 
     #resetBtn {
         font-size: 17px;
         width: 104px;
